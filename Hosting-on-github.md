@@ -48,13 +48,13 @@ Let's edit our README.md in the browser to customize it!
 
 :arrow_forward: In the README.md put the following:
 
-	~~~
+	
 	# My First Vector Tile Map in Mapbox GL JS
 
 	This repository contains the scripts and data for my first interactive web map made with Vector Tiles.
 
 	You can view my map <[HERE](http://username.github.io/repository)>
-	~~~
+	
 
 :arrow_forward: Change the user-name in the link to your own GitHub user name and the repository to your repository name! 
 
