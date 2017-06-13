@@ -1,6 +1,6 @@
 # Getting the code
 
-:arrow_forward: Download the repository github.io/maptime-ams/vector-tile-workshop
+:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]
 
 We will need the following files:
 
@@ -10,7 +10,7 @@ We will need the following files:
 
 :arrow_forward: Open the index.html file in your browser.
 
-Now you will see a map! You are ready to style it! But let's first explained what happened. If you have NO knowledge of HTML, CSS or JavaScript. Please read this page [Making a Web page]() first.
+Now you will see a map! You are ready to style it! But let's first explained what happened. If you have NO knowledge of HTML, CSS or JavaScript. Please read this page [Making a Web page](https://github.com/NieneB/Webmapping_for_beginners/wiki/Making-a-web-page) first.
 
 :information_source: In the HTML we create our page and add the mapbox-gl-js library to the `head`. In the `body` we create a `<div>` where our map will come and call our main.js script. 
 :information_source: In the CSS we style our map object and make it fill our whole browser screen. 

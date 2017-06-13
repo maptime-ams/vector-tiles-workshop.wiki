@@ -1,11 +1,11 @@
 
-:arrow_forward: Head over to GitHub.com and create a [new repository](https://github.com/new) named `myfirstvectormap`
+:arrow_forward: Head over to GitHub.com and create a [new repository](https://github.com/new) name it: `MaptimeAmsVectorMap`
 
-![](img/create_repro.png)
+![](https://github.com/NieneB/Webmapping_for_beginners/wiki/img/create_repro.png)
 
 :arrow_forward: Give your repository a nice description. Like:
 
-	My First Vector Tile Map in Mapbox GL JS
+	My First Vector Tile Map in Mapbox GL JS made during Maptime Amsterdam
 
 :arrow_forward: Setting: `Public`
 
@@ -17,7 +17,7 @@ Now we have our own repository!
 
 ### Uploading files
 
-:arrow_forward:. Upload all the files you need for your web map. 
+:arrow_forward:. Upload all the files you need for your map. 
 
 - index.html
 - main.css
@@ -32,7 +32,7 @@ GitHub has this awesome trick! If we change our main branch to a GitHub Pages br
 
 :arrow_forward: Then select the master branch source and click on the Save button.
 
-![GitHub Pages Source Setting](img/source-setting.png)
+![GitHub Pages Source Setting](https://github.com/NieneB/Webmapping_for_beginners/wiki/img/source-setting.png)
 
 Fire up a browser and go to http://username.github.io/repository.
 Change the user-name in the link to your own GitHub user name and the repository to your repository name! 
@@ -60,5 +60,18 @@ Let's edit our README.md in the browser to customize it!
 
 :arrow_forward: Commit changes. 
 
-### Now send the link to all your family and friends! 
-### And post your link to Maptime Amsterdam! 
+### Now share your link with Maptime Amsterdam
+
+:arrow_forward: Got to https://github.com/maptime-ams/vector-tiles-workshop 
+:arrow_forward: Got to the tab `Issues` and create `New issue`
+
+In the issue, plase copy the link to your map, your name and some nice comments. So we can collect all the maps made today! 
+
+:arrow_forward: Now share your link with all your fammily and friends! 
+
+
+**This was it!** Thank you for joining Maptime Amsterdam.
+If you want to learn more, check out the [[optional]] parts and the [[Intesting links]]! 
+
+Keep mapping!
+
