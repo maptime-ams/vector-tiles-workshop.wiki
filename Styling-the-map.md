@@ -23,16 +23,18 @@ We can add a click event that will show all the properties of the object you cli
 
 The Mapbox style specification also has a style type called `fill-extrusion` ! This can extrude a layer on a given height, or even a height property in the data! Unfortunatly our data does not contain any height properties, but we can style them on a given height! Let's do this:
 
-		{
-			"id": "building-extrusion",
-		 	"type": "fill-extrusion",
-		 	"source": "MAP",
-		 	"source-layer" : "buildings",
-		 	"maxzoom": 20,
-		 	"minzoom": 13,
-		 	"paint": {
-		 		"fill-extrusion-color": "#ff0000",
-		 		"fill-extrusion-height": 20px,
-		 		"fill-extrusion-opacity": 1
-		 	}
-		},
+```json
+{
+	"id": "building-extrusion",
+ 	"type": "fill-extrusion",
+ 	"source": "MAP",
+ 	"source-layer" : "buildings",
+ 	"maxzoom": 20,
+ 	"minzoom": 13,
+ 	"paint": {
+ 		"fill-extrusion-color": "#ff0000",
+ 		"fill-extrusion-height": 20px,
+ 		"fill-extrusion-opacity": 1
+ 	}
+},
+```
