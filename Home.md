@@ -85,4 +85,4 @@ Some background information, extra information or debug tips are shown in grey :
 
 So:
 
-:arrow_right: **Start with reading the [[ Step 1]]**
+:arrow_right: **Start with reading the [[Getting the code]]**
