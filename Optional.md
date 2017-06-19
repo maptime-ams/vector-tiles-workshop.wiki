@@ -1,25 +1,33 @@
+You can make your own tiles if you have some geodata. There are many tools and servers out there for generating and hosting vector tiles. Have a look at www.github mapbox vector tiles stuff.
+
+One of the best tools we found, and is available in Docker, is Tippecanoe from Mapbox itself. It is open source and free to use!
+
 # Making your own vector tiles with TippeCanoe! 
 
-Export your data to GeoJSON. For example with ogr2ogr or export from Qgis. 
+To use Tippecanoe you need:
 
-Then use tippeCanoe to make your vector tiles. 
+	- Docker
+	- Geodata as GeoJSONs
 
-## Tips:
-Tippecanoe only supports WGS84 and 5387 so transfrom your data to this!
 
-Get the code form https://github.com/mapbox/tippecanoe
+:arrow_forward: Export your geodata to GeoJSON. For example with `ogr2ogr` or export from Qgis or any other GIS tool you use.  
 
-Or use docker:
+:arrow_forward: Get Tippecanoe.
 
-	docker run niene/tippecanoe
+Get the code form https://github.com/mapbox/tippecanoe . Here you can also find their documentation. To build and run tippecanoe:
 
 	docker run -it --rm \
 	  -v /tiledata:/data \
 	  tippecanoe:latest \
 	  tippecanoe --output=/data/output.mbtiles /data/example.geojson
 
+I already dockerized Tippecaoe and put in on the Docker Hub. So you can also immediatly pull it form there. For the first time just run:
 
+	docker run niene/tippecanoe
+
+For more information just read the Tippecanoe documentation. If you have any questions, feel free to contact me!
 
 # Get tiles from OSM
+Another way of getting vector tiles, without having your own data is from OSM. 
+Have a look at http://osm2vectortiles.org/
 
-http://osm2vectortiles.org/

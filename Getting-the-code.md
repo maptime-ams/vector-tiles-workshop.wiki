@@ -2,21 +2,39 @@
 
 :arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop](https://github.com/maptime-ams/vector-tiles-workshop)
 
-We will need the following files:
+There are 2 folders. One based on the Amsterdam vector tiles and one with free world map vector tiles from OpenMap tiles. The URL for the Amsterdam tiles will be made available during the workshop on the 21st of June 2017 at the Waag Society. The code examples will be based on this tutorial. If you want to follow this workshop from home you can use the free tiles from OpenMap tiles.
+
+So open one of the folders, we will need the following files:
 
 - index.html
 - main.css
 - main.js
 
+Before we can see a map we will have to put in the right URL.
+
+:arrow_forward: Open the main.js file in your text editor. 
+
+## Setting up Amsterdam tiles
+
+:arrow_forward: Replace `https://linkto/vectors/{z}/{x}/{y}.pbf` on the 7th line with the given URL
+
+## Setting up World Map tiles
+
+:arrow_forward: Go to www.dddd.com and generate your own free key. 
+
+:arrow_forward: Replace `yourkey` with the generated key on the 7th line.
+
+```
+"url": "https://free.tilehosting.com/data/v3.json?key={yourkey}"
+```
+------------------------------------------------------------------------------------
+
+Now we can start! 
+
 :arrow_forward: Open the index.html file in your browser.
 
-Now you will see a map! You are ready to style it! But let's first explained what happened. If you have NO knowledge of HTML, CSS or JavaScript. Please read this page [Making a Web page](https://github.com/NieneB/Webmapping_for_beginners/wiki/Making-a-web-page) first.
+There is your map! You are ready to style it! But let's first explained what happened. If you have NO knowledge of HTML, CSS or JavaScript. Please read this page [Making a Web page](https://github.com/NieneB/Webmapping_for_beginners/wiki/Making-a-web-page) first.
 
-:information_source: In the HTML we create our page and add the mapbox-gl-js library to the `head`. In the `body` we create a `<div>` where our map will come and call our main.js script. 
-
-:information_source: In the CSS we style our map object and make it fill our whole browser screen. 
-
-That is it! The most interesting things happen in the JavaScript file! 
 
 ```html
 <!DOCTYPE html>
@@ -35,6 +53,8 @@ That is it! The most interesting things happen in the JavaScript file!
 </html>
 ```
 
+:information_source: In the HTML we create our page and add the mapbox-gl-js library to the `<head>`. In the `<body>` we create a `<div>` where our map will come and call our main.js script. 
+
 
 ```css
 html, body {
@@ -46,6 +66,10 @@ html, body {
   width: 100%;
 }
 ```
+
+:information_source: In the CSS we style our map object and make it fill our whole browser screen. 
+
+That is it! **The most interesting stuff happens in the JavaScript file!**
 
 :arrow_forward: Open the main.js file in your text editor.
 
@@ -80,3 +104,40 @@ map.addControl(new mapboxgl.NavigationControl(), "top-left");
 
 The `style_object` is made in the beginning of the script. So :arrow_forward: scroll back to the top! 
 
+The style object needs the following components:
+
+- version
+- name
+- sources 
+- layers 
+
+The 2 most important now are the sources and the layers. The sources now contain 1 source, namely our vector tiles that are hosted by Datalab Amsterdam.  
+
+```js
+"sources": {
+    "wm_vector":{
+      "type": "vector",
+      "url": "https://linkto/vectors/{z}/{x}/{y}.pbf"
+    }
+  },
+```
+
+Next we can create layers, accordingly on what layers are available in the vector data. The first layer is a background layer with the background fill color white. 
+
+```
+"layers":[ 
+	{ 
+		"id":  "background",
+      	"type": "background",
+      	"paint": {
+        	"background-color":"#FFFFFF"
+        	}
+    },
+	{ ... },
+	{ ... }
+]
+```
+
+We can specify these layers the way we want! So let start adjusting our own map. 
+
+:arrow_right: Continue to [[Styling the map]]

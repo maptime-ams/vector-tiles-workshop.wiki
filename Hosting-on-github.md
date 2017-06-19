@@ -63,6 +63,7 @@ Let's edit our README.md in the browser to customize it!
 ### Now share your link with Maptime Amsterdam
 
 :arrow_forward: Got to https://github.com/maptime-ams/vector-tiles-workshop 
+
 :arrow_forward: Got to the tab `Issues` and create `New issue`
 
 In the issue, plase copy the link to your map, your name and some nice comments. So we can collect all the maps made today! 
