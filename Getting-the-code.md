@@ -20,7 +20,7 @@ Before we can see a map we will have to put in the right URL.
 
 ## Setting up World Map tiles
 
-:arrow_forward: Go to www.dddd.com and generate your own free key. 
+:arrow_forward: Go to https://openmaptiles.com/hosting/ and generate your own free key. 
 
 :arrow_forward: Replace `yourkey` with the generated key on the 7th line.
 
@@ -96,9 +96,9 @@ map.addControl(new mapboxgl.NavigationControl(), "top-left");
 
 :information_source: `container: "map"` places the map in our `<div id="map">` object from the HTML file. 
 
-:information_source: `hash: true` puts the #location in the url of our map
+:information_source: `hash: true` puts the #location in the URL of our map. With `/zoom/lat/long/angle`.
 
-:information_source: `zoom`,`pitch` , `bearing` and `center` set the starting position of our map when 	opening it the first time. Now pointing to Amsterdam. 
+:information_source: `zoom`,`pitch` , `bearing` and `center` set the starting position of our map when opening it the first time. Now pointing to Amsterdam. 
 
 :information_source: `style: style_object` is where the magic happens! Here a style with a source is added to the map.
 
