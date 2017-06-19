@@ -1,3 +1,4 @@
+# Hosting on Github
 
 :arrow_forward: Head over to GitHub.com and create a [new repository](https://github.com/new) name it: `MaptimeAmsVectorMap`
 
@@ -23,10 +24,11 @@ Now we have our own repository!
 - main.css
 - main.js
 
+:exclamation: You can only host 1 page per repository. So put in only 1 `index.html`!! If you want to show multiple maps, create multiple repositories!
 
 ### Hosting with GitHub-Pages
 
-GitHub has this awesome trick! If we change our main branch to a GitHub Pages branch and put a `index.html` file in there, GitHub will host our website!
+GitHub has this awesome trick! If we change our main branch to a GitHub Pages branch and put a `index.html` file in there, GitHub will host your website!
 
 :arrow_forward: Click on the Settings tab and scroll down to the GitHub Pages section.
 

@@ -55,3 +55,7 @@ The Mapbox style specification also has a style type called `fill-extrusion` ! T
 },
 ```
 
+
+When you are ready and happy with your map, it is time to put in on-line for the world to see!
+
+:arrow_right: Go to the last step [[Hosting on Github]].
