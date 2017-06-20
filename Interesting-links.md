@@ -6,6 +6,7 @@
 * https://mapzen.com/documentation/vector-tiles/ 
 * http://www.paulnorman.ca/blog/2016/11/serving-vector-tiles/
 * https://www.mapbox.com/vector-tiles/specification/
+* http://gdunlop.github.io/Vector-tiles-remixed/
 
 ## Examples
 
@@ -43,6 +44,7 @@
 
 ## Generating tiles & Serving Tiles
 
+* https://github.com/mapbox/awesome-vector-tiles
 * https://github.com/pka/t-rex
 * http://tegola.io/
 * https://github.com/tilezen/tileserver
