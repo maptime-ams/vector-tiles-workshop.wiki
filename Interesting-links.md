@@ -7,10 +7,15 @@
 * http://www.paulnorman.ca/blog/2016/11/serving-vector-tiles/
 * https://www.mapbox.com/vector-tiles/specification/
 * http://gdunlop.github.io/Vector-tiles-remixed/
+* http://erictheise.com/geostack-deck/
+* http://pro.arcgis.com/en/pro-app/help/data/services/use-vector-tiled-layers.html
+* https://bocoup.com/blog/exploring-new-technologies-for-making-maps-vector-tiles-webgl-part-one
 
 ## Examples
 
 * https://www.mapbox.com/gallery/
+* https://mapzen.com/products/maps/
+* https://osmbuildings.org/
 
 ## Visualizing tiles
 
