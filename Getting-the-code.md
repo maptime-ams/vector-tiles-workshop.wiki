@@ -2,34 +2,13 @@
 
 :arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop](https://github.com/maptime-ams/vector-tiles-workshop)
 
-There are 2 folders. One based on the Amsterdam vector tiles and one with free world map vector tiles from OpenMap tiles. The URL for the Amsterdam tiles will be made available during the workshop on the 21st of June 2017 at the Waag Society. The code examples will be based on this tutorial. If you want to follow this workshop from home you can use the free tiles from OpenMap tiles.
+In the folder `Workshop_Materials` there are 2 folders. One based on the Amsterdam vector tiles provided by Datalab and one with free world map vector tiles from OpenMap tiles. The URL for the Amsterdam tiles will be made available for the workshop on the 21st of June 2017 at the Waag Society. The code examples will be based on this tutorial. If you want to follow this workshop from home or see the whole world instead of only Amsterdam, you can use the free tiles from OpenMap tiles.
 
 So open one of the folders, we will need the following files:
 
 - index.html
 - main.css
 - main.js
-
-Before we can see a map we will have to put in the right URL.
-
-:arrow_forward: Open the main.js file in your text editor. 
-
-## Setting up Amsterdam tiles
-
-:arrow_forward: Replace `https://linkto/vectors/{z}/{x}/{y}.pbf` on the 7th line with the given URL
-
-## Setting up World Map tiles
-
-:arrow_forward: Go to https://openmaptiles.com/hosting/ and generate your own free key. 
-
-:arrow_forward: Replace `yourkey` with the generated key on the 7th line.
-
-```
-"url": "https://free.tilehosting.com/data/v3.json?key={yourkey}"
-```
-------------------------------------------------------------------------------------
-
-Now we can start! 
 
 :arrow_forward: Open the index.html file in your browser.
 
@@ -39,17 +18,17 @@ There is your map! You are ready to style it! But let's first explained what hap
 ```html
 <!DOCTYPE html>
 <html>
-	<head>
-	    <meta charset='utf-8' />
-		<title>Vector-Tile Viewer</title>
-		<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.37.0/mapbox-gl.js'></script>
-		<link rel="stylesheet" href="main.css">
-		<link href='https://api.mapbox.com/mapbox-gl-js/v0.37.0/mapbox-gl.css' rel='stylesheet' />
-	</head>
-		<body>
-		<div id="map"></div>
-		<script src="main.js"></script>
-	</body>
+		<head>
+				<meta charset='utf-8' />
+				<title>Vector-Tile Viewer</title>
+				<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.37.0/mapbox-gl.js'></script>
+				<link rel="stylesheet" href="main.css">
+				<link href='https://api.mapbox.com/mapbox-gl-js/v0.37.0/mapbox-gl.css' rel='stylesheet' />
+		</head>
+				<body>
+				<div id="map"></div>
+				<script src="main.js"></script>
+		</body>
 </html>
 ```
 
@@ -58,12 +37,12 @@ There is your map! You are ready to style it! But let's first explained what hap
 
 ```css
 html, body {
-  font-family: sans-serif;
-  width: 100%;
+	font-family: sans-serif;
+	width: 100%;
 }
 #map {
-  height: 750px;
-  width: 100%;
+	height: 750px;
+	width: 100%;
 }
 ```
 
@@ -77,22 +56,23 @@ That is it! **The most interesting stuff happens in the JavaScript file!**
 
 ```js
 //Initialize Map
-
 var map = new mapboxgl.Map({
-    container: "map",
-    hash: true,
-    style: style_object,
-    zoom: 11,
-    pitch: 60,
-    bearing: 62.4,
-    center: [ 4.8, 52.4]
+		// container id
+		container: "map",
+		hash: true,
+		// style location
+		style: style_object,
+		// starting position
+		zoom: 11,
+		pitch: 60,
+		bearing: 62.4,
+		center: [ 4.8, 52.4]
 });
 
 // Add zoom and rotation controls to the map.
 map.addControl(new mapboxgl.NavigationControl(), "top-left");
 ```
-
-:information_source: `new mapboxgl.Map({...});` creates a mapbox gl map! 
+:information_source: `new mapboxgl.Map({...});` creates a mapbox GL map! 
 
 :information_source: `container: "map"` places the map in our `<div id="map">` object from the HTML file. 
 
@@ -100,44 +80,81 @@ map.addControl(new mapboxgl.NavigationControl(), "top-left");
 
 :information_source: `zoom`,`pitch` , `bearing` and `center` set the starting position of our map when opening it the first time. Now pointing to Amsterdam. 
 
-:information_source: `style: style_object` is where the magic happens! Here a style with a source is added to the map.
+:information_source: `style: style_object` is where the magic happens! Here the style location containing the source, and layers are added to the map. The style location can also be an Url to a style. 
 
-The `style_object` is made in the beginning of the script. So :arrow_forward: scroll back to the top! 
+We have the style immediately in our script. Scroll back to the top to see the variable `style_object` So :arrow_forward: scroll back to the top! 
 
-The style object needs the following components:
+The standard properties of a Mapbox style specification contain the tile sources, map layers and other resources. We do not use the sprite and glyphs in this workshop. 
 
-- version
-- name
-- sources 
-- layers 
+The Mapbox Root properties of a style specification:
+```js
+{
+		"version": 8,
+		"name": "Mapbox Streets",
+		"sprite": "mapbox://sprites/mapbox/streets-v8",
+		"glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
+		"sources": {...},
+		"layers": [...]
+}
+```
 
-The 2 most important now are the sources and the layers. The sources now contain 1 source, namely our vector tiles that are hosted by Datalab Amsterdam.  
+The 2 most important for now are the `sources` and the `layers`. The sources now contain 1 source, namely our vector tiles that are hosted by Datalab Amsterdam. It is an array of URLs, to speed up the retrieving of our tiles over 4 channels. 
 
 ```js
 "sources": {
-    "wm_vector":{
-      "type": "vector",
-      "url": "https://linkto/vectors/{z}/{x}/{y}.pbf"
-    }
-  },
+		"wm_vector":{
+			"type": "vector",
+			"tiles": [
+				"https://t1.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+				"https://t2.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+				"https://t3.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+				"https://t4.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf"]
+		}
+	},
 ```
+
 
 Next we can create layers, accordingly on what layers are available in the vector data. The first layer is a background layer with the background fill color white. 
 
 ```
 "layers":[ 
-	{ 
-		"id":  "background",
-      	"type": "background",
-      	"paint": {
-        	"background-color":"#FFFFFF"
-        	}
-    },
-	{ ... },
-	{ ... }
+		{ 
+				"id":  "background",
+				"type": "background",
+				"paint": {
+						"background-color":"#FFFFFF"
+						}
+		},
+		{ ... },
+		{ ... }
 ]
 ```
 
 We can specify these layers the way we want! So let start adjusting our own map. 
+
+-----------------------------------------------------------------------------------
+
+## Setting up World Map tiles
+
+If you want to use different tiles, for example the whole world you could use tiles from openmaptile.com or create your own tiles and use these. A little example for the world map tiles which are json tiles. 
+
+:arrow_forward: Replace the `"sources":{}` property with the following code:
+
+```js
+"sources": {
+				"openmaptiles": {
+						"type": "vector",
+						"url": "https://free.tilehosting.com/data/v3.json?key={yourkey}"
+				} 
+		},
+```
+
+:arrow_forward: Go to https://openmaptiles.com/hosting/ and generate your own free key. 
+
+:arrow_forward: Replace `yourkey` with the generated key.
+
+------------------------------------------------------------------------------------
+
+Now we can start! 
 
 :arrow_right: Continue to [[Styling the map]]
