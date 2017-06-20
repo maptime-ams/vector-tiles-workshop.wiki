@@ -18,17 +18,17 @@ There is your map! You are ready to style it! But let's first explained what hap
 ```html
 <!DOCTYPE html>
 <html>
-		<head>
-				<meta charset='utf-8' />
-				<title>Vector-Tile Viewer</title>
-				<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.37.0/mapbox-gl.js'></script>
-				<link rel="stylesheet" href="main.css">
-				<link href='https://api.mapbox.com/mapbox-gl-js/v0.37.0/mapbox-gl.css' rel='stylesheet' />
-		</head>
-				<body>
-				<div id="map"></div>
-				<script src="main.js"></script>
-		</body>
+	<head>
+		<meta charset='utf-8' />
+		<title>Vector-Tile Viewer</title>
+		<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.37.0/mapbox-gl.js'></script>
+		<link rel="stylesheet" href="main.css">
+		<link href='https://api.mapbox.com/mapbox-gl-js/v0.37.0/mapbox-gl.css' rel='stylesheet' />
+	</head>
+		<body>
+		<div id="map"></div>
+		<script src="main.js"></script>
+	</body>
 </html>
 ```
 
@@ -57,16 +57,16 @@ That is it! **The most interesting stuff happens in the JavaScript file!**
 ```js
 //Initialize Map
 var map = new mapboxgl.Map({
-		// container id
-		container: "map",
-		hash: true,
-		// style location
-		style: style_object,
-		// starting position
-		zoom: 11,
-		pitch: 60,
-		bearing: 62.4,
-		center: [ 4.8, 52.4]
+	// container id
+	container: "map",
+	hash: true,
+	// style location
+	style: style_object,
+	// starting position
+	zoom: 11,
+	pitch: 60,
+	bearing: 62.4,
+	center: [ 4.8, 52.4]
 });
 
 // Add zoom and rotation controls to the map.
@@ -89,12 +89,12 @@ The standard properties of a Mapbox style specification contain the tile sources
 The Mapbox Root properties of a style specification:
 ```js
 {
-		"version": 8,
-		"name": "Mapbox Streets",
-		"sprite": "mapbox://sprites/mapbox/streets-v8",
-		"glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
-		"sources": {...},
-		"layers": [...]
+	"version": 8,
+	"name": "Mapbox Streets",
+	"sprite": "mapbox://sprites/mapbox/streets-v8",
+	"glyphs": "mapbox://fonts/mapbox/{fontstack}/{range}.pbf",
+	"sources": {...},
+	"layers": [...]
 }
 ```
 
@@ -102,13 +102,13 @@ The 2 most important for now are the `sources` and the `layers`. The sources now
 
 ```js
 "sources": {
-		"wm_vector":{
-			"type": "vector",
-			"tiles": [
-				"https://t1.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
-				"https://t2.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
-				"https://t3.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
-				"https://t4.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf"]
+	"wm_vector":{
+		"type": "vector",
+		"tiles": [
+			"https://t1.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+			"https://t2.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+			"https://t3.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf",
+			"https://t4.data.amsterdam.nl/wm/{z}/{x}/{y}.pbf"]
 		}
 	},
 ```
@@ -118,15 +118,15 @@ Next we can create layers, accordingly on what layers are available in the vecto
 
 ```
 "layers":[ 
-		{ 
-				"id":  "background",
-				"type": "background",
-				"paint": {
-						"background-color":"#FFFFFF"
-						}
-		},
-		{ ... },
-		{ ... }
+	{ 
+		"id":  "background",
+		"type": "background",
+		"paint": {
+			"background-color":"#FFFFFF"
+			}
+	},
+	{ ... },
+	{ ... }
 ]
 ```
 
@@ -142,11 +142,11 @@ If you want to use different tiles, for example the whole world you could use ti
 
 ```js
 "sources": {
-				"openmaptiles": {
-						"type": "vector",
-						"url": "https://free.tilehosting.com/data/v3.json?key={yourkey}"
-				} 
-		},
+		"openmaptiles": {
+			"type": "vector",
+			"url": "https://free.tilehosting.com/data/v3.json?key={yourkey}"
+		} 
+	},
 ```
 
 :arrow_forward: Go to https://openmaptiles.com/hosting/ and generate your own free key. 
