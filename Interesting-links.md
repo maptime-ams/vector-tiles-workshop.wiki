@@ -1,7 +1,65 @@
 # Interesting links
 
-• https://openmaptiles.org/
+### About Vector Tiles
 
-• https://www.mapbox.com/gallery/
+* http://wiki.openstreetmap.org/wiki/Vector_tiles
+* https://mapzen.com/documentation/vector-tiles/ 
+* http://www.paulnorman.ca/blog/2016/11/serving-vector-tiles/
+* https://www.mapbox.com/vector-tiles/specification/
 
-• https://mapzen.com/documentation/vector-tiles/ 
+### Examples
+
+* https://www.mapbox.com/gallery/
+
+### Visualizing tiles
+
+#### Mapbox GL JS
+
+* https://www.mapbox.com/mapbox-gl-js/api/
+* Mapbox Studio
+
+#### OpenLayers
+
+* https://openlayers.org/en/latest/examples/osm-vector-tiles.html
+
+#### Leaflet
+
+* http://leafletjs.com/plugins.html#vector-tiles
+* https://speakerdeck.com/hallahan/leaflet-vector-tiles
+
+#### Maputnik
+
+* http://maputnik.com/
+* https://github.com/maputnik/editor/wiki
+
+#### D3.js
+
+* https://bl.ocks.org/mbostock/5593150
+* https://www.npmjs.com/package/d3-tile
+
+#### Mapzen
+
+* https://mapzen.com/documentation/vector-tiles/display-tiles/
+
+### Generating tiles & Serving Tiles
+
+* https://github.com/pka/t-rex
+* http://tegola.io/
+* https://github.com/tilezen/tileserver
+* https://openmaptiles.org/
+
+#### OSM
+
+* http://osm2vectortiles.org/
+* https://github.com/osm2vectortiles/osm2vectortiles
+
+#### Geoserver
+
+* http://docs.geoserver.org/latest/en/user/extensions/vectortiles/tutorial.html
+* https://www.slideshare.net/jgarnett/vector-tiles-with-geoserver-and-openlayers
+
+#### Mapbox TippeCanoe
+
+* https://github.com/mapbox/tippecanoe
+
+

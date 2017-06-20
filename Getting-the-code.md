@@ -98,7 +98,7 @@ The Mapbox Root properties of a style specification:
 }
 ```
 
-The 2 most important for now are the `sources` and the `layers`. The sources now contain 1 source, namely our vector tiles that are hosted by Datalab Amsterdam. It is an array of URLs, to speed up the retrieving of our tiles over 4 channels. 
+The 2 most important for now are the `sources` and the `layers`. The sources now contain 1 source, namely our vector tiles that are hosted by Datalab Amsterdam. It is an array of URLs, to speed up the retrieving of our tiles and rendered parallel. 
 
 ```js
 "sources": {

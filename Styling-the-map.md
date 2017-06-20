@@ -62,7 +62,7 @@ We will explain the filter later on.
 The layers contain some additional data. As you can see some layers are styled according to their properties. Do you want to know what kind of properties area available in the vector tile data then we have to request those in the browser. We can only see the data of the rendered tiles in the browser.
 
 
-> How to use the Web console. 
+> ###How to use the Web console. 
 > 
 >  :arrow_forward: In your browser when you opened your html 
 >
@@ -75,15 +75,15 @@ The layers contain some additional data. As you can see some layers are styled a
 >
 >  :arrow_forward: Just have a look around. Nothing can happen!
 
-:arrow_forward: Got to the tab Web Console. 
+:arrow_forward: Go to the tab Web Console. 
 
 :arrow_forward: Type the following in the command line and press enter.
 
 ```
-	map.queryRenderedFeatures()
+map.queryRenderedFeatures()
 ```
 
-Now you will see all the objects that are rendered in the browser. Explore them to see all the data rendered!
+Now you will see all the objects that are rendered in the browser. Explore them to see all the objects and their properties!
 
 ### Filters
 

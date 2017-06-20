@@ -16,4 +16,4 @@
 **More advanced stuff:**
 
 * [[Optional making your own tiles]]
-* [[Optional hosting your own tiles]]
+* [[Interesting Links]]
