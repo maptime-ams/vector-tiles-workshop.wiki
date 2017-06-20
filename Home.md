@@ -8,8 +8,12 @@ The team from [Webmapper](http://webmapper.net/) developed this workshop in the 
 
 <p align="center"> <img align="center" src="https://raw.githubusercontent.com/wiki/NieneB/Webmapping_for_beginners/img/webmapper_logo_tekst.png" alt="webmapper"> </p>
 
+Webmapper is a cartographic development and consultancy company based in Utrecht, the Netherlands. -They make geographic applications for the web with special attention for web-cartography.
 
-Webmapper is a cartographic development and consultancy company based in Utrecht, the Netherlands. -They make geographic applications for the web with special attention for web-cartography. 
+Datalab Amsterdam is providing the vector tiles. Datalab is a working space, knowledge hub and open stage. A place where everyone is invited to work open and safe with data for and from Amsterdam. At Datalab the city is working on making plenty of datasets open to use. 
+
+<p align="center"> <img align="center" src="https://github.com/maptime-ams/vector-tiles-workshop/blob/master/img/datalab.png" alt="Datalab"> </p>
+
 
 ## What are Vector Tiles
 
