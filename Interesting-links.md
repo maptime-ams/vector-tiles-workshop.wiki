@@ -1,5 +1,9 @@
 # Interesting links
 
+## Web Maps
+
+* https://www.mapbox.com/help/how-web-maps-work/
+
 ## About Vector Tiles
 
 * http://wiki.openstreetmap.org/wiki/Vector_tiles
@@ -10,12 +14,15 @@
 * http://erictheise.com/geostack-deck/
 * http://pro.arcgis.com/en/pro-app/help/data/services/use-vector-tiled-layers.html
 * https://bocoup.com/blog/exploring-new-technologies-for-making-maps-vector-tiles-webgl-part-one
+* http://mike.teczno.com/img/Geomeetup-slides-2013-04.pdf
 
 ## Examples
 
 * https://www.mapbox.com/gallery/
 * https://mapzen.com/products/maps/
 * https://osmbuildings.org/
+* https://parallel.co.uk/
+* http://osm2vectortiles.org/maps/
 
 ## Visualizing tiles
 
