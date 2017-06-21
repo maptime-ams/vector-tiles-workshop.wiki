@@ -68,13 +68,13 @@ Let's edit our README.md in the browser to customize it!
 
 :arrow_forward: Got to the tab `Issues` and create `New issue`
 
-In the issue, plase copy the link to your map, your name and some nice comments. So we can collect all the maps made today! 
+In the issue, please copy the link to your map, your name and some nice comments. So we can collect all the maps made today! 
 
-:arrow_forward: Now share your link with all your fammily and friends! 
+:arrow_forward: Now share your link with all your family and friends! 
 
 
 **This was it!** Thank you for joining Maptime Amsterdam.
-If you want to learn more, check out the [[optional]] parts and the [[Intesting links]]! 
+If you want to learn more, check out the [[optional]] parts and the [[Interesting links]]! 
 
 Keep mapping!
 
