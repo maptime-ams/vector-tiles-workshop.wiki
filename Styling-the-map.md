@@ -160,7 +160,31 @@ The Mapbox style specification also has a style type called `fill-extrusion` ! T
 
 `fill-extrusion-height` has its units in meters. 
 
+## Mapbox Key and Geo locator
 
+The coolest thing is, because we use our own tiles, we do not need to use a Mapbox key.
+
+There are some features though, which do require a key. For example the Geo locater Control. 
+
+If you add the following code below the code in the `main.js` file you will add a browser's geolocation API to the map. 
+
+```js
+// Add geolocator
+map.addControl(new mapboxgl.GeolocateControl({
+    positionOptions: {
+        enableHighAccuracy: true
+    }
+}));
+```
+It also requires a key. Get one [here](https://www.mapbox.com/signup/?route-to=https://www.mapbox.com/studio/account/tokens/)
+
+Then add the following to the `main.js` just before the code for the geo locator.
+
+```js
+mapboxgl.accessToken = myAccessToken;
+```
+
+----------------------------------------------------
 
 When you are ready and happy with your map, it is time to put in on-line for the world to see!
 
