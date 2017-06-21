@@ -20,7 +20,7 @@ Get the code form https://github.com/mapbox/tippecanoe . Here you can also find 
 	  tippecanoe:latest \
 	  tippecanoe --output=/data/output.mbtiles /data/example.geojson
 
-I already dockerized Tippecaoe and put in on the Docker Hub. So you can also immediatly pull it form there. For the first time just run:
+I already dockerized Tippecaoe and put in on the Docker Hub. So you can also immediately pull it form there. For the first time just run:
 
 	docker run niene/tippecanoe
 
