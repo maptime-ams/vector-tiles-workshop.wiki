@@ -72,7 +72,6 @@ In the issue, please copy the link to your map, your name and some nice comments
 
 :arrow_forward: Now share your link with all your family and friends! 
 
-
 **This was it!** Thank you for joining Maptime Amsterdam.
 If you want to learn more, check out the [[optional]] parts and the [[Interesting links]]! 
 
