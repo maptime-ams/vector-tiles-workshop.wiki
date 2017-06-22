@@ -10,11 +10,11 @@ Now is the time to start making your own map. The way you want it or like it. Th
 
 ## Assignment: Make the map like you want it!
 
-In this step we will give you some tips and explanation of what is all possible in styling the map. The vector tiles are given and contain a lot of useful data. The styling we use is based on the Mapbox GL styling specifications. You can find all the documentation on https://www.mapbox.com/vector-tiles/specification/
+In this step we will give you some tips and explanation of what is all possible in styling the map. The vector tiles are given and contain a lot of useful data. The styling we use is based on the Mapbox GL styling specifications. You can find all the documentation on https://www.mapbox.com/mapbox-gl-js/api/
 
 :arrow_forward: Read the fundamentals from Mapbox GL JS at https://www.mapbox.com/help/mapbox-gl-js-fundamentals/
 
-:arrow_forward: Go to https://www.mapbox.com/vector-tiles/specification/ and have a look at the documentation about what is all possible.
+:arrow_forward: Go to https://www.mapbox.com/mapbox-gl-js/api/ and have a look at the documentation about what is all possible.
 
 Some tips from us:
 
