@@ -4,7 +4,7 @@
 
 In the folder `Workshop_Materials` there are 2 folders. One based on the Amsterdam vector tiles provided by Datalab and one with free world map vector tiles from OpenMap tiles. The URL for the Amsterdam tiles will be made available for the workshop on the 21st of June 2017 at the Waag Society. The code examples will be based on this tutorial. If you want to follow this workshop from home or see the whole world instead of only Amsterdam, you can use the free tiles from OpenMap tiles.
 
-So open one of the folders, we will need the following files:
+So open the Amsterdam folder, we will need the following files:
 
 - index.html
 - main.css
@@ -136,7 +136,19 @@ We can specify these layers the way we want! So let start adjusting our own map.
 
 ## Setting up World Map tiles
 
-If you want to use different tiles, for example the whole world you could use tiles from openmaptile.com or create your own tiles and use these. A little example for the world map tiles which are json tiles. 
+We also provide a little example for the world map tiles which are json tiles. If you want to use different tiles, for example the whole world you could use tiles from openmaptile.com or create your own tiles and use these. 
+
+Now open the World folder in the WorkshopMaterials, there you again see the following files:
+
+- index.html
+- main.css
+- main.js
+
+:arrow_forward: Open the index.html file in the world folder in your browser.
+
+You wont see anything yet, because you need a licence key to use the tiles. 
+
+:arrow_forward: Open the main.js file with your text editor.
 
 :arrow_forward: Replace the `"sources":{}` property with the following code:
 
@@ -153,8 +165,11 @@ If you want to use different tiles, for example the whole world you could use ti
 
 :arrow_forward: Replace `yourkey` with the generated key.
 
-------------------------------------------------------------------------------------
 
-Now we can start! 
+There is your map! You are ready to style it! 
+
+---------------------------------------------
+
+Choose one of the maps for styling! 
 
 :arrow_right: Continue to [[Styling the map]]
