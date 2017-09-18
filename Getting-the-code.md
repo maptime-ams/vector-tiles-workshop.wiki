@@ -21,9 +21,9 @@ There is your map! You are ready to style it! But let's first explained what hap
 	<head>
 		<meta charset='utf-8' />
 		<title>Vector-Tile Viewer</title>
-		<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.37.0/mapbox-gl.js'></script>
+		<script src='https://api.mapbo:arrow_forward: Download the repository [https://github.com/maptime-ams/vector-tiles-workshop)[https://github.com/maptime-ams/vector-tiles-workshop]x.com/mapbox-gl-js/v0.40.0/mapbox-gl.js'></script>
 		<link rel="stylesheet" href="main.css">
-		<link href='https://api.mapbox.com/mapbox-gl-js/v0.37.0/mapbox-gl.css' rel='stylesheet' />
+		<link href='https://api.mapbox.com/mapbox-gl-js/v0.40.0/mapbox-gl.css' rel='stylesheet' />
 	</head>
 		<body>
 		<div id="map"></div>
